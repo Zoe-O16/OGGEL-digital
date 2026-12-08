@@ -64,6 +64,11 @@ export default function Page() {
             <span className="proj-title">Metanarratives in the Fashion Domain</span>
             <span className="proj-url"><span className="u">fmn-thesis.nl</span><svg className="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
           </a>
+          <a className="proj" href="https://awear.vercel.app/app/" target="_blank" rel="noopener noreferrer" data-hover data-reveal>
+            <span className="proj-cat">Web app</span>
+            <span className="proj-title">Awear: how synthetic is your favourite brand?</span>
+            <span className="proj-url"><span className="u">awear.vercel.app</span><svg className="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
         </div>
       </section>
       
